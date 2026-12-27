@@ -6,7 +6,7 @@
 
 ## Hey, what's up? 👋
 
-<img align="right" src="./rickAndMorty.gif" width="220" alt="Rick and Morty"/>
+<img align="right" src="./rickAndMorty-chill.webp" width="280" alt="Rick and Morty"/>
 
 Sou o Henrique, formado em **Análise e Desenvolvimento de Sistemas** pela **FATEC Bragança Paulista** e atualmente trabalho como Analista de Sistemas.
 
