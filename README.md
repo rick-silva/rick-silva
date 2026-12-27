@@ -1,48 +1,57 @@
 <div align="center">
-  
-<h1 align="center"> Henrique Santana <img align="center" src="https://cdn-icons-png.flaticon.com/512/3242/3242257.png" width="70"/></h1>
-  <p align="center">
-    <img align="center" alt="GIF portal Rick and Morty" src="./portalRickAndMorty.gif" width="150"/>
-  </p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:182230,100:475569&text=Henrique%20Santana&fontColor=FFFFFF&fontSize=45&desc=Developer%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=75"/>
+
+  <i>Always building something.</i>
 </div>
 
-## Sobre Mim
+## Hey, what's up? 👋
 
-Olá! Me chamo **Henrique Santana**, tenho 22 anos e sou formado em **Análise e Desenvolvimento de Sistemas** na **FATEC Bragança Paulista**. Sou **Desenvolvedor Front-end** 🖥️ e apaixonado por novas tecnologias, além de estar começando a explorar o universo da **Segurança da Informação** 🔐.
+<img align="right" src="./rickAndMorty.gif" width="220" alt="Rick and Morty"/>
 
-Atualmente, trabalho com suporte a redes de computadores, ajudando clientes a resolverem problemas técnicos, mas a minha verdadeira paixão é criar interfaces **dinâmicas e interativas**. 🚀
+Sou o Henrique, formado em **Análise e Desenvolvimento de Sistemas** pela **FATEC Bragança Paulista** e atualmente trabalho como Analista de Sistemas.
 
+Gosto de programar, explorar novas tecnologias e tirar ideias do papel.
 
-## 🚀 Tecnologias que Eu Uso
+Por aqui você vai encontrar projetos pessoais, experimentos e algumas ideias aleatórias.
 
-Aqui estão algumas das tecnologias que uso no meu dia a dia para desenvolver projetos incríveis:
+<br clear="all"/>
+
+## 🛠️ My toolbox
 
 <div align="center">
-  <img alt="Rick-HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="Rick-CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="Rick-JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img alt="Rick-React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img alt="Rick-Tailwind-CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <br />
-  <img alt="Rick-Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img alt="Rick-Visual-Studio-Code" src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,sqlite&theme=dark"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,linux,vscode,vercel&theme=dark"/>
 </div>
 
-## Como Falar Comigo!
+## ⚡ Beyond the code
 
-Fique à vontade para me encontrar nas redes sociais! Estou sempre aberto a novas conexões e bate-papos sobre tecnologia, segurança da informação ou, quem sabe, algo geek!
+- 🤖 Inteligência artificial e automação
+- 🔐 Cybersecurity
+- 🎮 Games e cultura geek
+- 🧪 Projetos e experimentos
+- 🎨 Design e desenvolvimento
+
+<br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/henrique-santana-445357198" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="./lofi.gif" width="550" alt="Lo-fi aesthetic"/>
+
+  <br/><br/>
+
+  <i>Stay curious. Keep building.</i>
+</div>
+
+## 🌎 Let's connect!
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/henrique-santana-445357198">
+    <img src="https://img.shields.io/badge/LinkedIn-182230?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  
-  <p align="center">
-    <img alt="GIF Rick and Morty" src="./rickAndMorty.gif" width="500" />
-  </p>
 </div>
 
-## Meus Contatos 🖖
+<br/>
 
-Se você também ama front-end, segurança ou qualquer coisa geek, bora trocar umas ideias? 😎
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:182230,100:475569&height=100&section=footer"/>
